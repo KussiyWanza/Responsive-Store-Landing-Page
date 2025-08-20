@@ -1,0 +1,495 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*Main nav styling*/
+.main-nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.5),
+    /* top: semi-transparent */ rgba(0, 0, 0, 0) /* bottom: fully transparent */
+  );
+  font-size: 1.5rem;
+  user-select: none;
+  margin-bottom: 3rem;
+}
+.mn-menu-btn {
+  padding: 0.1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.3rem;
+  width: 6rem;
+  color: white;
+  background-color: transparent;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  transition: 0.1s;
+  border-radius: 0.2rem;
+}
+.mn-menu-btn ion-icon {
+  font-size: 1.5rem;
+}
+.mn-menu-btn:hover {
+  background-color: #ffffff22;
+}
+
+.mn-h1 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2.6rem;
+  letter-spacing: 3px;
+  color: white;
+  margin-top: 1.5rem;
+  margin-bottom: -1.5rem;
+}
+
+.mn-store-btn {
+  padding: 0.3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.3rem;
+  width: 6rem;
+  color: white;
+  background-color: transparent;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  transition: 0.1s;
+  border-radius: 0.2rem;
+}
+.mn-store-btn ion-icon {
+  font-size: 1.2rem;
+}
+.mn-store-btn:hover {
+  background-color: #ffffff22;
+}
+/*Main nav ends*/
+
+/*body image*/
+body {
+  background-image: url(/images/bg-1.png);
+  background-position: bottom;
+}
+
+/*Hero section*/
+.hero-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+  font-family: roboto;
+  margin-bottom: 10rem;
+}
+
+.hs-h1 {
+  font-size: 18vw;
+  font-family: "Arizonia", cursive;
+  user-select: none;
+}
+
+.hero-section p {
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.1rem;
+  font-size: 0.8rem;
+}
+
+.hs-btn {
+  font-size: 0.6rem;
+  color: white;
+  background-color: transparent;
+  outline: none;
+  border: 1px solid white;
+  border-radius: 3rem;
+  letter-spacing: 0.1rem;
+  padding: 0.9rem 1.5rem;
+  cursor: pointer;
+  transition: 0.25s;
+}
+.hs-btn:hover {
+  background-color: white;
+  color: black;
+}
+/*Hero section ends*/
+
+/*First section starts*/
+.first-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: black;
+  padding: 2rem;
+}
+.fs-div-1 {
+  /*border: 2px solid white;*/
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: roboto;
+  letter-spacing: 0.1rem;
+}
+.fs-h2 {
+  font-size: 4rem;
+  font-weight: 100;
+}
+
+/*First section ends*/
+
+/*Mid-section starts*/
+.mid-section {
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding-top: 10rem;
+  padding-bottom: 20rem;
+}
+.ms-h1 {
+  font-family: "Arizonia", cursive;
+  font-size: 4rem;
+}
+/*Mid section ends*/
+
+/*Product section starts*/
+.products-section {
+  background-color: black;
+  color: white;
+  padding: 1rem 3rem;
+  padding-bottom: 15rem;
+}
+.ps-h2 {
+  font-family: roboto;
+  font-size: 2.6rem;
+  margin-bottom: 3rem;
+}
+
+.main-set-1 {
+  background: linear-gradient(
+    to bottom,
+    rgba(101, 101, 101, 0.285),
+    /* top: semi-transparent */ rgba(0, 0, 0, 0) /* bottom: fully transparent */
+  );
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+  padding-top: 4rem;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 0.7rem;
+  border: 1px solid gray;
+}
+.ps-set-1 {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  width: 90%;
+  margin-bottom: 2rem;
+}
+.ps-set-2 {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  width: 90%;
+  margin-bottom: 2rem;
+}
+.ps-set-3 {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  width: 90%;
+  margin-bottom: 2rem;
+}
+
+/*Tourbillon div*/
+.tourbillon-div {
+  padding: 2rem;
+  width: 50%;
+  background-image: url(/images/tourbillion.jpeg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  border-radius: 0.5rem;
+  user-select: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.tourbillon-div:hover {
+  width: 51%;
+}
+.tourbillon-div p {
+  font-family: roboto;
+  letter-spacing: 0.1rem;
+  font-size: 0.7rem;
+}
+.tourbillon-div h2 {
+  font-family: "Arizonia", cursive;
+  font-size: 7vw;
+  margin-bottom: 25rem;
+}
+.tourbillon-div button {
+  outline: none;
+  border: none;
+  background-color: transparent;
+  color: white;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/*mistral div*/
+.mistral-div {
+  padding: 2rem;
+  width: 50%;
+  background-image: url(/images/mistral.jpeg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  border-radius: 0.5rem;
+  user-select: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.mistral-div:hover {
+  width: 51%;
+}
+.mistral-div p {
+  font-family: roboto;
+  letter-spacing: 0.1rem;
+  font-size: 0.7rem;
+}
+.mistral-div h2 {
+  font-family: "Arizonia", cursive;
+  font-size: 7vw;
+  margin-bottom: 25rem;
+}
+.mistral-div button {
+  outline: none;
+  border: none;
+  background-color: transparent;
+  color: white;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/*Bolide div*/
+.bolide-div {
+  padding: 2rem;
+  width: 50%;
+  background-image: url(/images/bolide.jpeg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  border-radius: 0.5rem;
+  user-select: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.bolide-div:hover {
+  width: 51%;
+}
+.bolide-div p {
+  font-family: roboto;
+  letter-spacing: 0.1rem;
+  font-size: 0.7rem;
+}
+.bolide-div h2 {
+  font-family: "Arizonia", cursive;
+  font-size: 7vw;
+  margin-bottom: 25rem;
+}
+.bolide-div button {
+  outline: none;
+  border: none;
+  background-color: transparent;
+  color: white;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/*Chiron pur-sport div*/
+.chiron-ps-div {
+  padding: 2rem;
+  width: 50%;
+  background-image: url(/images/chiron-ps.jpeg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  border-radius: 0.5rem;
+  user-select: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.chiron-ps-div:hover {
+  width: 51%;
+}
+.chiron-ps-div p {
+  font-family: roboto;
+  letter-spacing: 0.1rem;
+  font-size: 0.7rem;
+}
+.chiron-ps-div h2 {
+  font-family: "Arizonia", cursive;
+  font-size: 5vw;
+  margin-bottom: 25rem;
+}
+.chiron-ps-div button {
+  outline: none;
+  border: none;
+  background-color: transparent;
+  color: white;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/*Divo div*/
+.divo-div {
+  padding: 2rem;
+  width: 50%;
+  background-image: url(/images/divo.jpeg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  border-radius: 0.5rem;
+  user-select: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.divo-div:hover {
+  width: 51%;
+}
+.divo-div p {
+  font-family: roboto;
+  letter-spacing: 0.1rem;
+  font-size: 0.7rem;
+}
+.divo-div h2 {
+  font-family: "Arizonia", cursive;
+  font-size: 7vw;
+  margin-bottom: 25rem;
+}
+.divo-div button {
+  outline: none;
+  border: none;
+  background-color: transparent;
+  color: white;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/*Centodieci div*/
+.centodieci-div {
+  padding: 2rem;
+  width: 50%;
+  background-image: url(/images/centodieci.jpeg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  border-radius: 0.5rem;
+  user-select: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.centodieci-div:hover {
+  width: 51%;
+}
+.centodieci-div p {
+  font-family: roboto;
+  letter-spacing: 0.1rem;
+  font-size: 0.7rem;
+}
+.centodieci-div h2 {
+  font-family: "Arizonia", cursive;
+  font-size: 7vw;
+  margin-bottom: 25rem;
+}
+.centodieci-div button {
+  outline: none;
+  border: none;
+  background-color: transparent;
+  color: white;
+  text-decoration: underline;
+  cursor: pointer;
+}
+/*Product section ends*/
+
+/*Footer starts*/
+.footer {
+  background-color: rgb(33, 33, 33);
+  color: white;
+  font-family: roboto;
+  padding: 3rem;
+}
+.footer h2 {
+  font-size: 2rem;
+}
+.footer-ul {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  padding: 2rem;
+  text-decoration: none;
+}
+.footer-li {
+  list-style: none;
+}
+.footer-li a {
+  text-decoration: none;
+  color: white;
+}
+.footer-li a:hover {
+  font-weight: 900;
+}
+
+.social h2 {
+  font-size: 1.5rem;
+}
+
+.social-ul {
+  display: flex;
+  justify-items: flex-start;
+  gap: 0.2rem;
+}
+.social-ul li {
+  list-style-type: none;
+  font-size: 1.5rem;
+}
+/*Footer ends*/
